@@ -1,6 +1,6 @@
 Bienvenidos a la wiki de la app LemonChat para Android
 
-![My Unicorn](http://imgur.com/HJBhMmc)
+(http://imgur.com/HJBhMmc)
 
 LemonChat
 Proyecto desarrollado por:
