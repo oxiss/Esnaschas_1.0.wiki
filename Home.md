@@ -1,6 +1,6 @@
 Bienvenidos a la wiki de la app LemonChat para Android
 
-![Lemonchat](http://imgur.com/HJBhMmc)
+![Lemonchat](http://i.imgur.com/HJBhMmc.png)
 
 LemonChat
 Proyecto desarrollado por:
