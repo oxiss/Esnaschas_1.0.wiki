@@ -8,7 +8,8 @@ El login de la aplicación se ha llevado a cabo con las herramientas que facilit
 
 1. MainActivity.Java --> En primer lugar comprueba si estamos logueados en Parse. En caso negativo, nos manda a la pantalla de login
 
-```ParseUser currentUser = ParseUser.getCurrentUser();
+```
+ParseUser currentUser = ParseUser.getCurrentUser();
         if (currentUser != null) {
         }
         else{
@@ -27,16 +28,17 @@ En el login de la aplicacion se hace una comprobacion en varias fases. "Parse.co
 
 
 
-`if (tUsr.trim().isEmpty()|tPass.trim().isEmpty()) {`
-            `circularButton1.setProgress(-1);`
-            `esperar(circularButton1);`
-            `builder.setMessage(message);`
-            `builder.setTitle(errortittle);`
-            `builder.setPositiveButton(android.R.string.ok, null);`
-            `builder.setIcon(android.R.drawable.ic_dialog_alert);`
+```if (tUsr.trim().isEmpty()|tPass.trim().isEmpty()) {
+            circularButton1.setProgress(-1);
+            esperar(circularButton1);
+            builder.setMessage(message);
+            builder.setTitle(errortittle);
+            builder.setPositiveButton(android.R.string.ok, null);
+            builder.setIcon(android.R.drawable.ic_dialog_alert);
 
-            `AlertDialog dialog = builder.create();`
-            `dialog.show();`
-        `}`
+            AlertDialog dialog = builder.create();
+            dialog.show();
+        }
+```
 
 
