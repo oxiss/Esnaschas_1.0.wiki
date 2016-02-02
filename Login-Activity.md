@@ -6,7 +6,7 @@ El login de la aplicación se ha llevado a cabo con las herramientas que facilit
 `private static final long SPLASH_SCREEN_DELAY = 3000;`
 
 
-1. MainActivity.Java --> En primer lugar comprueba si estamos logueados en Parse. En caso negativo, nos manda a la pantalla de login
+2. MainActivity.Java --> En primer lugar comprueba si estamos logueados en Parse. En caso negativo, nos manda a la pantalla de login
 
 ```
 ParseUser currentUser = ParseUser.getCurrentUser();
@@ -22,7 +22,7 @@ ParseUser currentUser = ParseUser.getCurrentUser();
 
 Se realiza un intent para volver a login sin posibilidad de volver atrás
 
-1. Login
+3. Login
 
 En el login de la aplicacion se hace una comprobacion en varias fases. "Parse.com" comprueba que el usuario y la contraseña sean reales. También comprueba mediante la clase ParseException que los campos estén rellenos y que el email sea correcto (esté bien formado). En nuestro caso añadimos la comprobacion doble de que todos los campos estén rellenos para mostrar un mensaje de error en caso contrario
 
