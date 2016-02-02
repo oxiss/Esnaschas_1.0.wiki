@@ -28,7 +28,7 @@ En el login de la aplicacion se hace una comprobacion en varias fases. "Parse.co
 
 
 
-```if (tUsr.trim().isEmpty()|tPass.trim().isEmpty()) {
+````if (tUsr.trim().isEmpty()|tPass.trim().isEmpty()) {
             circularButton1.setProgress(-1);
             esperar(circularButton1);
             builder.setMessage(message);
@@ -39,6 +39,6 @@ En el login de la aplicacion se hace una comprobacion en varias fases. "Parse.co
             AlertDialog dialog = builder.create();
             dialog.show();
         }
-```
+````
 
 
