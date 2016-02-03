@@ -22,3 +22,26 @@ dependencies {
     compile 'com.github.dmytrodanylyk.circular-progress-button:library:1.1.3'
 }
 ```
+
+Posteriormente, debemos añadirlo a nuestro Layout
+
+```
+<com.dd.CircularProgressButton
+    android:id="@+id/btnWithText"
+    android:layout_width="196dp"
+    android:layout_height="64dp"
+    android:layout_marginTop="16dp"
+    android:textColor="@color/white"
+    android:textSize="18sp"
+    app:cpb_textComplete="@string/Complete"
+    app:cpb_textError="@string/Error"
+    app:cpb_textIdle="@string/Upload" />
+```
+
+Para pasar entre los diferentes estados del botón se puede utilizar el método
+
+```
+CircularProgressButton.setProgress(int value)
+```
+
+Siendo 0 el valor normal, 1-99 el valor de carga, 100 el valor completo y -1 el valor de error
