@@ -48,4 +48,4 @@ Siendo 0 el valor normal, 1-99 el valor de carga, 100 el valor completo y -1 el 
 
 ## 4. Diseño de pantallas
 
-![Diseño de pantallas](http://i.imgur.com/GAefnkz.jpg?1).
+![Diseño de pantallas](http://i.imgur.com/FMRm8l6.jpg?1).
