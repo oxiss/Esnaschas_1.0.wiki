@@ -45,3 +45,7 @@ CircularProgressButton.setProgress(int value)
 ```
 
 Siendo 0 el valor normal, 1-99 el valor de carga, 100 el valor completo y -1 el valor de error
+
+## 4. Diseño de pantallas
+
+![Diseño de pantallas](http://i.imgur.com/GAefnkz.jpg?1).
