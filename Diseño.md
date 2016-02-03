@@ -9,8 +9,9 @@ Como color de acento se ha escogido #8BC34A (Verde luminoso)
 
 ## 2. Fondo de pantalla
 
-Los fondos de pantalla de toda la aplicación se han diseñado 
+Los fondos de pantalla de toda la aplicación han sido diseñados completamente por el equipo de desarrollo. Se ha utilizado Photoshop para diseñarlos. Consisten basicamente en una capa naranja con una imagen inferior (imagen de un limon repetida varias veces) y el titulo de la aplicacion o la funcionalidad en la parte superior.
 
+El estilo de letra utilizado para los titulos y subtitulos y que da personalidad a la aplicacion es AmaticSC-Regular.
 ## 3. Boton de login
 
 ## 
